@@ -11,3 +11,8 @@ https://github.com/ryanhoo/PhotoCropper
 代码查看
 
 https://github.com/lfkdsk/JustWeTools
+
+Recycler动画
+
+http://blog.piasy.com/2016/04/04/Insight-Android-RecyclerView-ItemAnimator/
+
