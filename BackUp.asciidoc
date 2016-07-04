@@ -16,3 +16,6 @@ Recycler动画
 
 http://blog.piasy.com/2016/04/04/Insight-Android-RecyclerView-ItemAnimator/
 
+Recycler删除Item 调用notifyItemRemoved(position)可以显示动画，但是不能同时调用notifyDataSetChanged，否则没有动画效果的。不调用notifyDataSetChanged的话，Item的position不会更新，所以会混乱，所以在删除数据之后，调用notifyItemRemoved显示动画，还需要调用notifyItemRangeChanged(position, getItemCount());来更新一下position。
+
+
