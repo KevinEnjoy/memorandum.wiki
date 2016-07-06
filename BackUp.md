@@ -26,6 +26,9 @@ ionic是一个轻量的手机UI库，具有速度快，界面现代化、美观�
 
 ```
 https://github.com/driftyco/ionic
+https://segmentfault.com/q/1010000002655479
 http://www.ionic.wang/start-index.html
 http://www.runoob.com/ionic/ionic-install.html
+https://github.com/phodal/designiot-app
+https://github.com/phodal/learning-ionic
 ```
