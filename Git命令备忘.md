@@ -2,3 +2,4 @@
 
 $ git push origin --delete <branchName>
 
+$ git checkout -t origin/dev 
