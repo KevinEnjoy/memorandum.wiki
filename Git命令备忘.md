@@ -7,5 +7,6 @@ $ git push origin --delete <branchName>
 $ git checkout -t origin/dev 
 
 不再追踪文件
+
 $ git rm --cached readme.txt
 
