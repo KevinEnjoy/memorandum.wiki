@@ -32,3 +32,6 @@ http://www.runoob.com/ionic/ionic-install.html
 https://github.com/phodal/designiot-app
 https://github.com/phodal/learning-ionic
 ```
+
+http://ju.outofmemory.cn/entry/169700
+https://github.com/android-cn/android-discuss/issues/256
