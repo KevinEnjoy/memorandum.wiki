@@ -33,5 +33,8 @@ https://github.com/phodal/designiot-app
 https://github.com/phodal/learning-ionic
 ```
 
+关于Activity被回收，Fragment还在的问题 
+
 http://ju.outofmemory.cn/entry/169700
+
 https://github.com/android-cn/android-discuss/issues/256
