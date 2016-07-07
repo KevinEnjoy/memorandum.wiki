@@ -2,4 +2,10 @@
 
 $ git push origin --delete <branchName>
 
+克隆远程分支
+
 $ git checkout -t origin/dev 
+
+不再追踪文件
+$ git rm --cached readme.txt
+
