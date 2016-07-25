@@ -48,3 +48,8 @@ Angular官网中文文档
 
 https://angular.cn/
 
+微信运动
+https://www.daryl.red/index.php/20160229/get-step-on-wechat-with-ledongliapp/
+https://github.com/zhengmin1989/WechatSportCheat
+http://joychou.org/index.php/web/weixinyundong.html
+http://iot.weixin.qq.com/wiki/document-9_6.html
